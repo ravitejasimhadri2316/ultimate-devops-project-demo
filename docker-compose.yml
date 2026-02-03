@@ -46,7 +46,7 @@ services:
         condition: service_healthy
     logging: *logging
 
-  # AdService
+  # AdServic
   ad:
     image: ${IMAGE_NAME}:${DEMO_VERSION}-ad
     container_name: ad
