@@ -17,7 +17,7 @@ services:
   # ******************
   # Core Demo Services
   # ******************
-  # Accounting service
+  # Accounting servic
   accounting:
     image: ${IMAGE_NAME}:${DEMO_VERSION}-accounting
     container_name: accounting
